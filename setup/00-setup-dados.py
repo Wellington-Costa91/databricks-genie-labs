@@ -27,13 +27,13 @@
 
 import json, re
 
-dbutils.widgets.text("catalogo", "", "1. Catálogo (vazio = catálogo padrão)")
+dbutils.widgets.text("catalogo", "ntag_hackthon_2026", "1. Catálogo (vazio = catálogo padrão)")
 dbutils.widgets.text("schema", "genie_lab", "2. Schema")
 dbutils.widgets.dropdown("criar_agente", "nao", ["nao", "sim"], "3. Criar agente gabarito (instrutor)")
-dbutils.widgets.text("warehouse_id", "", "4. SQL warehouse do gabarito (vazio = automático)")
+dbutils.widgets.text("warehouse_id", "7be2fe903af77b8c", "4. SQL warehouse do gabarito (vazio = automático)")
 dbutils.widgets.dropdown("apagar_tudo", "nao", ["nao", "sim"], "5. Apagar as minhas tabelas")
 dbutils.widgets.dropdown("criar_mv", "nao", ["nao", "sim"], "6. Lab 2: criar metric view gabarito (instrutor)")
-dbutils.widgets.text("dominio", "", "7. Lab 2: domínio da turma (tag, ex.: workshop_genie)")
+dbutils.widgets.text("dominio", "workshop-databricks", "7. Lab 2: domínio da turma (tag ou nome)")
 
 APAGAR = dbutils.widgets.get("apagar_tudo") == "sim"
 CRIAR_AGENTE = dbutils.widgets.get("criar_agente") == "sim" and not APAGAR
@@ -404,7 +404,7 @@ measures:
             return ("❌", "nenhum domínio visível")
         if not DOMINIO:
             return ("⚠️", f"{len(dominios)} domínios visíveis; informe o campo 7 para checar o domínio da turma e a criação de Page")
-        d = next((x for x in dominios if x.get("tag_key", "").lower() == DOMINIO.lower()), None)
+        d = next((x for x in dominios if DOMINIO.lower() in (x.get("tag_key", "").lower(), x.get("name", "").lower())), None)
         return ("✅", f"domínio '{d['tag_key']}' encontrado") if d else ("❌", f"domínio '{DOMINIO}' não encontrado entre {len(dominios)}")
 
 
@@ -414,7 +414,7 @@ measures:
 
 
     def checar_page():
-        d = next((x for x in dominios if x.get("tag_key", "").lower() == DOMINIO.lower()), None)
+        d = next((x for x in dominios if DOMINIO.lower() in (x.get("tag_key", "").lower(), x.get("name", "").lower())), None)
         if not d:
             return ("⚠️", "não testado (sem domínio da turma no campo 7)")
         pg = w.api_client.do("POST", "/api/2.0/knowledge/pages", body={

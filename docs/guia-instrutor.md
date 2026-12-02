@@ -5,6 +5,7 @@
 **Uma semana antes**
 - Confirme com o cliente: workspace, catálogo e schema da turma, SQL warehouse, grupo da turma, se o Genie One está habilitado, se os Wikis (Beta) estão habilitados e quem cria o domínio da área no Discover.
 - Peça os acessos da [lista de pré-requisitos](pre-requisitos.md) para o grupo.
+- Valores padrão já preenchidos no setup e nos labs: catálogo `ntag_hackthon_2026`, SQL warehouse `7be2fe903af77b8c` e domínio do Lab 2 `workshop-databricks`. Em outro ambiente, troque nos campos do topo.
 
 **Na véspera**
 - Rode `setup/00-setup-dados.py` com um usuário de teste do cliente (não admin) para validar as permissões.
