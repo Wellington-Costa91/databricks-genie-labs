@@ -12,7 +12,7 @@
 - Rode o Lab 1 uma vez de ponta a ponta e confira se a 1ª rodada do benchmark falha e a 2ª passa.
 - **Camada semântica (Lab 2):** peça a um curador que crie o **domínio** da área em *Discover › Create › Create domain* (ex.: *Operação de transporte*).
   Em contas com muitos domínios pode faltar cota de *tag policies*; nesse caso use um domínio existente ou um subdomínio.
-- **Checagem do Lab 2 (no setup):** rode o setup com o usuário de teste e o campo **7. Domínio** = o domínio da turma. A tabela final mostra ✅/⚠️/❌ para metric view, certificação, domínio, Page (rascunho criado e apagado) e Wiki, com a correção de cada item. Genie One e metric view no agente ficam como ⚠️ (conferir na UI).
+- **Checagem do Lab 2 (no setup):** rode o setup com o usuário de teste e o campo **7. Domínio** = o domínio da turma. A tabela final mostra ✅/⚠️/❌ para metric view, certificação, domínio, Page (rascunho criado e apagado) e Wiki, com a correção de cada item. Genie One fica como ⚠️ (conferir na UI). O agente do Lab 1 não recebe a metric view no Lab 2.
 - Plano B do Lab 2: campo **6 = sim** cria a metric view `mv_operacao_transporte_<sufixo>` pronta e certificada (mesmo YAML do tutorial); com o campo **3 = sim**, ela entra também no agente gabarito.
 - Rode o Lab 2 uma vez de ponta a ponta e confira a pergunta de validação no Genie One (antes e depois).
 
@@ -43,8 +43,7 @@
 | 2 · Certificar | 1 |
 | 3 · Três Pages | 7 |
 | 4 · Wiki (opcional; demo do instrutor) | 2 |
-| 5 · Metric view no agente | 3 |
-| 6 · Genie One, depois | 2 |
+| 5 · Genie One, depois | 2 |
 
 - **Etapa 0 é o gancho:** sem a Page “Polo Jandaia”, o Genie One encontra o agente mas não confia no jargão e pede confirmação. Depois das Pages, responde e cita **Genie Ontology (2)**.
 - Pages só entram na Genie Ontology quando **publicadas**. Mudanças podem levar alguns minutos para refletir.
