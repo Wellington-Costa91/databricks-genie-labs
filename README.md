@@ -1,14 +1,14 @@
 # Genie hands-on labs
 
 Labs práticos de **Genie Agents** e da **camada semântica do Unity Catalog** na Databricks, com dados fictícios de transporte de gás natural.
-O participante cria um agente **V0** só com tabelas, mede com um **benchmark** (que falha), faz a curadoria
-(**Knowledge Store**, **exemplos** e **instruções**), e mede de novo (que passa).
-No Lab 2, leva esse conhecimento para o Unity Catalog (**metric view**, **certificação**, **Pages** e **Wiki**) e confirma no Genie One que a empresa toda passou a responder igual.
+No Lab 1, o participante cria um agente **V0** só com tabelas, faz uma pergunta, aplica três ajustes (**Resources**, **Example** e **Instruction**)
+e faz a mesma pergunta de novo.
+No Lab 2, leva os conceitos do negócio para o Unity Catalog como **Pages** e confirma no Genie One que a empresa toda passa a usá-los.
 
 | Lab | Conteúdo | Duração | Status |
 |---|---|---|---|
-| [Lab 1 · Genie Agent](labs/lab-1-genie-agent/) | V0 → benchmark 0/3 → curadoria → benchmark 3/3 | ~20 min | Pronto |
-| [Lab 2 · Camada semântica](labs/lab-2-camada-semantica/) | Levar o que o agente sabe para o Unity Catalog: metric view, certificação, Pages, Wiki (opcional); validar no Genie One | ~25 min | Pronto |
+| [Lab 1 · Genie Agent](labs/lab-1-genie-agent/) | Uma pergunta → três ajustes (Resources, Example, Instruction) → a mesma pergunta | ~10 min | Pronto |
+| [Lab 2 · Camada semântica](labs/lab-2-camada-semantica/) | Levar os conceitos do agente para Pages no Unity Catalog (em Draft) e validar no Genie One | ~10 min | Pronto |
 
 ## Começo rápido
 

@@ -13,9 +13,9 @@
 # MAGIC Pode ser executado de novo sem efeitos colaterais: as suas tabelas são recriadas.
 # MAGIC
 # MAGIC Opcional (instrutor): o campo **3** cria um Genie Agent já curado com as suas tabelas (gabarito ou plano B).
-# MAGIC O Lab 2 (camada semântica) é feito na UI pelo próprio participante: metric view `mv_operacao_transporte_<sufixo>`, Pages, certificação e Wiki. O campo **5** também apaga a sua metric view; as Pages são removidas no Discover.
+# MAGIC O Lab 2 (camada semântica) é feito na UI pelo próprio participante: 3 Pages em rascunho (Draft) no domínio da turma. As Pages são removidas no Discover.
 # MAGIC
-# MAGIC **Checagem do Lab 2 (sempre roda, não interrompe o setup):** testa no ambiente o que o Lab 2 precisa (metric view, certificação, domínios, Pages, Wiki) e mostra uma tabela ✅/⚠️/❌ com a correção de cada item.
+# MAGIC **Checagem do Lab 2 (sempre roda, não interrompe o setup):** testa no ambiente o domínio e a criação de Page (e, como extra, metric view, certificação e Wiki) e mostra uma tabela ✅/⚠️/❌ com a correção de cada item.
 # MAGIC Informe no campo **7** o domínio que a turma vai usar para testar também a criação de Page (um rascunho de teste é criado e apagado na hora).
 # MAGIC O campo **6** (instrutor) cria a metric view do Lab 2 já pronta e certificada (gabarito ou plano B); com o campo **3**, ela entra também no agente gabarito.
 # MAGIC
