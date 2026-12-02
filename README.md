@@ -15,17 +15,18 @@ No Lab 2, leva esse conhecimento para o Unity Catalog (**metric view**, **certif
 1. Confira os [pré-requisitos](docs/pre-requisitos.md).
 2. Importe [`setup/00-setup-dados.py`](setup/00-setup-dados.py) no workspace (*Workspace › Import*) e clique em **Run all**.
    Cada participante ganha 4 tabelas com o próprio sufixo (ex.: `pontos_entrega_maria_silva`).
-3. Siga os labs em um dos formatos (Lab 1 e depois Lab 2):
-   - **Notebook:** importe [`lab-1-genie-agent.ipynb`](labs/lab-1-genie-agent/lab-1-genie-agent.ipynb). Rode a célula *Configuração* (ou *Run all*): cada SQL e texto sai pronto com o seu catálogo, schema e sufixo.
-   - **HTML:** baixe e abra [`lab-1-genie-agent.html`](labs/lab-1-genie-agent/lab-1-genie-agent.html) no navegador (sumário lateral, botão *Copiar* e campos no topo que preenchem os trechos com os seus valores).
-   - **Lab 2:** [`lab-2-camada-semantica.ipynb`](labs/lab-2-camada-semantica/lab-2-camada-semantica.ipynb) ou [`lab-2-camada-semantica.html`](labs/lab-2-camada-semantica/lab-2-camada-semantica.html).
+3. Importe e siga os notebooks, na ordem:
+   - **Lab 1:** [`lab-1-genie-agent.ipynb`](labs/lab-1-genie-agent/lab-1-genie-agent.ipynb)
+   - **Lab 2:** [`lab-2-camada-semantica.ipynb`](labs/lab-2-camada-semantica/lab-2-camada-semantica.ipynb)
+
+   Rode a célula *Configuração* (ou *Run all*): cada SQL e texto sai pronto com o seu catálogo, schema e sufixo.
 
 ## Estrutura
 
 ```
 setup/00-setup-dados.py        notebook de preparo (1 clique, sufixo por usuário, limpeza opcional)
-labs/lab-1-genie-agent/        tutorial (.ipynb e .html), prints (img/) e gerador (build.py)
-labs/lab-2-camada-semantica/   tutorial do Lab 2 (.ipynb e .html), prints (img/) e gerador (build.py)
+labs/lab-1-genie-agent/        notebook do Lab 1
+labs/lab-2-camada-semantica/   notebook do Lab 2
 docs/pre-requisitos.md         permissões, compute e recursos necessários
 docs/guia-instrutor.md         checklist, tempos, cuidados na demo e limpeza
 ```

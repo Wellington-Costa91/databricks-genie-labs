@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 .DS_Store
 .ipynb_checkpoints/
+
+# Ferramentas de manutenção (ficam só na cópia local)
+labs/*/build.py
+labs/*/img/
+labs/*/*.html

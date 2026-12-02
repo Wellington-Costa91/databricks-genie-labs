@@ -266,7 +266,7 @@ else:
 # COMMAND ----------
 
 if not APAGAR:
-    # Definição oficial da metric view do Lab 2. O tutorial (labs/lab-2-camada-semantica/build.py) lê este mesmo bloco: mantenha só aqui.
+    # Definição oficial da metric view do Lab 2. O tutorial do Lab 2 usa este mesmo bloco: mantenha só aqui.
     YAML_MV = """version: 1.1
 comment: "Indicadores oficiais da operação de transporte de gás: volume transportado e utilização da capacidade dos pontos de entrega ativos. Dados fictícios."
 source: {medicao_diaria}
