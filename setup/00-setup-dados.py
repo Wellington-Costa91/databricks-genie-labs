@@ -666,3 +666,8 @@ if CRIAR_AGENTE:
     assert m.get("status") == "COMPLETED", "O agente não respondeu; veja a mensagem acima."
 else:
     print('Sem agente gabarito (campo 3 = nao): teste do agente não executado.')
+
+# COMMAND ----------
+
+# DBTITLE 1,Teste sem skill
+print("teste sem skill")
