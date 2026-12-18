@@ -666,3 +666,20 @@ if CRIAR_AGENTE:
     assert m.get("status") == "COMPLETED", "O agente não respondeu; veja a mensagem acima."
 else:
     print('Sem agente gabarito (campo 3 = nao): teste do agente não executado.')
+
+# COMMAND ----------
+
+# DBTITLE 1,Contagem de linhas - markdown
+# MAGIC %md
+# MAGIC ## 5. Contagem de linhas das tabelas criadas
+# MAGIC Mostra quantas linhas tem cada uma das **suas** tabelas criadas pelo setup, para conferir que os dados foram carregados.
+
+# COMMAND ----------
+
+# DBTITLE 1,Contagem de linhas por tabela
+if not APAGAR:
+    contagens = [
+        (b, T(b), spark.table(f"{FQ}.`{N[b]}`").count())
+        for b in BASE
+    ]
+    display(spark.createDataFrame(contagens, "tabela_base STRING, tabela STRING, linhas LONG"))
