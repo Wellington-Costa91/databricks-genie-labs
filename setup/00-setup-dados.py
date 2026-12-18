@@ -683,3 +683,13 @@ if not APAGAR:
         for b in BASE
     ]
     display(spark.createDataFrame(contagens, "tabela_base STRING, tabela STRING, linhas LONG"))
+
+# COMMAND ----------
+
+# DBTITLE 1,Contagem de colunas por tabela
+if not APAGAR:
+    colunas = [
+        (b, T(b), len(spark.table(f"{FQ}.`{N[b]}`").columns))
+        for b in BASE
+    ]
+    display(spark.createDataFrame(colunas, "tabela_base STRING, tabela STRING, colunas INT"))
