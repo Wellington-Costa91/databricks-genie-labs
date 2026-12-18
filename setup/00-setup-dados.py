@@ -692,4 +692,5 @@ if not APAGAR:
         (b, T(b), len(spark.table(f"{FQ}.`{N[b]}`").columns))
         for b in BASE
     ]
+    # Exibe o número de colunas de cada tabela criada pelo setup
     display(spark.createDataFrame(colunas, "tabela_base STRING, tabela STRING, colunas INT"))
